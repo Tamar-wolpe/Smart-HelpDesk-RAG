@@ -1,0 +1,38 @@
+# --- אבטחה ופרטיות (קריטי!) ---
+.env
+*.pem
+*.key
+
+# --- פייתון וסביבה וירטואלית ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# --- נתוני פרויקט ה-AI (לשמירה על סדר ומשקל) ---
+storage/
+extracted_data.json
+
+# --- לוגים ושגיאות ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- הגדרות עורך קוד (VS Code / JetBrains) ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.sln
+*.sw?
+
+# --- מערכת הפעלה ---
+.DS_Store
+Thumbs.db
